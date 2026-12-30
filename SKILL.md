@@ -1,7 +1,7 @@
 ---
 name: avto-avatar-video-producer
 description: "Готовь естественное выступление цифрового ведущего с понятной речью и уместными демонстрациями."
-license: "AutoStudio.io | AS45-86F7C08E9B6EEDD88203 | AS-1.0 | См. LICENSE.txt"
+license: "AutoStudio.io | AS45-86F7C08E9B6EEDD88203 | AS-Free-1.0 | См. LICENSE.txt"
 ---
 # AutoStudio.io · Продюсер виртуального ведущего
 Готовь естественное выступление цифрового ведущего с понятной речью и уместными демонстрациями.
@@ -32,4 +32,4 @@ license: "AutoStudio.io | AS45-86F7C08E9B6EEDD88203 | AS-1.0 | См. LICENSE.txt
 
 ---
 
-© AutoStudio.io · AS45-86F7C08E9B6EEDD88203 · AS-1.0. Коммерческая работа по договору. Передача и распространение навыка запрещены. См. LICENSE.txt.
+© AutoStudio.io · AS-Free-1.0. Условия бесплатного использования в LICENSE.txt.
